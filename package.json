@@ -1,0 +1,16 @@
+{
+  "name": "convoipro-travaux",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Robot de nuit : lit les arrêtés de circulation départementaux publiés en PDF et les republie en JSON pour ConvoiPro.",
+  "type": "module",
+  "scripts": {
+    "nuit": "node run.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^4.10.38"
+  }
+}

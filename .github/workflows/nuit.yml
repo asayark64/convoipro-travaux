@@ -1,0 +1,38 @@
+name: Travaux de la nuit
+
+on:
+  schedule:
+    - cron: "30 2 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nuit
+  cancel-in-progress: false
+
+jobs:
+  collecter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      TZ: Europe/Paris
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Outils de lecture des scans
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-fra poppler-utils
+      - run: npm ci
+      - name: Collecte
+        run: node run.mjs
+      - name: Publication
+        run: |
+          git config user.name "robot-travaux"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sortie etat
+          git diff --cached --quiet || git commit -m "Travaux du $(date +%F)"
+          git push
