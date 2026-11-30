@@ -31,3 +31,5 @@ for (const f of modules) {
   }
 }
 console.log(bilan.join("\n"));
+// Bilan lisible sans compte GitHub (le journal des Actions ne l'est pas) : une passe complète seulement.
+if (!filtre.length) writeFileSync("sortie/bilan.json", JSON.stringify({ maj: new Date().toISOString(), lignes: bilan }, null, 1));
