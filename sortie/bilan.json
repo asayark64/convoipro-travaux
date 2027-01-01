@@ -1,14 +1,14 @@
 {
- "maj": "2026-12-31T09:52:25.325Z",
+ "maj": "2027-01-01T10:09:21.296Z",
  "lignes": [
-  "32 Arrêtés de circulation 32 : 10 en cours ou à venir (80 lus), 5 s",
-  "50 Arrêtés de circulation 50 : 181 en cours ou à venir (807 lus), 18 s",
-  "59 Arrêtés de circulation 59 : 87 en cours ou à venir (315 lus), 20 s",
+  "32 Arrêtés de circulation 32 : 10 en cours ou à venir (82 lus), 16 s",
+  "50 Arrêtés de circulation 50 : 139 en cours ou à venir (806 lus), 82 s",
+  "59 Arrêtés de circulation 59 : 59 en cours ou à venir (315 lus), 1 s",
   "61 Arrêtés de circulation 61 : ÉCHEC (liste Dematdoc illisible) — fichier de la veille conservé",
-  "62 Arrêtés de circulation 62 : 100 en cours ou à venir (185 lus), 20 s",
+  "62 Arrêtés de circulation 62 : 82 en cours ou à venir (185 lus), 11 s",
   "70 Gênes à la circulation 70 : ÉCHEC (page infos-routes illisible) — fichier de la veille conservé",
-  "78 Arrêtés de circulation 78 (Bulletin officiel) : 11 en cours ou à venir (19 lus), 221 s",
+  "78 Arrêtés de circulation 78 (Bulletin officiel) : 10 en cours ou à venir (17 lus), 221 s",
   "79 Arrêtés de circulation 79 : ÉCHEC (aucun arrêté listé (portail indisponible ?)) — fichier de la veille conservé",
-  "87 Arrêtés de circulation 87 : 61 en cours ou à venir (134 lus), 134 s"
+  "87 Arrêtés de circulation 87 : 45 en cours ou à venir (134 lus), 5 s"
  ]
 }
